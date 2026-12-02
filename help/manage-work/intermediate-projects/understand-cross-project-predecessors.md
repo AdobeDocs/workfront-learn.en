@@ -8,7 +8,7 @@ role: User
 level: Intermediate
 activity: deploy
 team: Technical Marketing
-last-substantial-update: '2024-04-02T00:00:00.000Z'
+last-substantial-update: '2026-12-02T00:00:00.000Z'
 jira: KT-13737
 doc-type: video
 exl-id: 1789418f-095b-4621-afe7-fd222d5908e8
